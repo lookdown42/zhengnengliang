@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>注册 - 时代榜样·张桂梅</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">张</span>张桂梅 · 正能量之星</a>
+    <div class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="about.html">人物简介</a>
+      <a href="history.html">成长历程</a>
+      <a href="deeds.html">典型事迹</a>
+      <a href="comment.html">荣誉评价</a>
+    </div>
+    <div class="nav-right">
+      <div class="nav-auth" id="navAuth"></div>
+      <a class="nav-cta" href="comment.html">学习榜样</a>
+    </div>
+  </div>
+</nav>
+
+<main class="auth-main">
+  <div class="auth-card">
+    <a class="auth-back" id="authBack" href="index.html">← 返回</a>
+    <div class="auth-badge">JOIN US</div>
+    <h1>创建账号</h1>
+    <p class="auth-sub">加入我们，一起学习榜样精神</p>
+
+    <div id="authMsg" class="auth-msg"></div>
+
+    <form id="registerForm" novalidate>
+      <div class="field">
+        <label for="regUsername">用户名</label>
+        <input id="regUsername" type="text" placeholder="至少 2 个字符" autocomplete="username" />
+      </div>
+      <div class="field">
+        <label for="regPassword">密码</label>
+        <input id="regPassword" type="password" placeholder="至少 6 位" autocomplete="new-password" />
+      </div>
+      <div class="field">
+        <label for="regPassword2">确认密码</label>
+        <input id="regPassword2" type="password" placeholder="再次输入密码" autocomplete="new-password" />
+      </div>
+      <button class="btn btn-primary auth-submit" type="submit">注册</button>
+    </form>
+
+    <div class="auth-foot">已有账号？<a id="footLogin" href="login.html">去登录</a></div>
+    <div class="auth-tip">演示说明：账号仅保存在当前浏览器，不会上传到服务器；请勿使用真实密码。</div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>© 2026 时代榜样——张桂梅正能量之星网站</div>
+    <div class="footer-social">
+      <a href="index.html">首页</a>
+      <a href="about.html">简介</a>
+      <a href="history.html">历程</a>
+      <a href="deeds.html">事迹</a>
+      <a href="comment.html">评价</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

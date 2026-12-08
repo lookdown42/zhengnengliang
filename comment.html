@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/auth.css" />
 </head>
 <body>
 <nav class="nav">
@@ -20,7 +21,10 @@
       <a href="deeds.html">典型事迹</a>
       <a href="comment.html" class="active">荣誉评价</a>
     </div>
-    <a class="nav-cta" href="index.html">返回首页</a>
+    <div class="nav-right">
+      <div class="nav-auth" id="navAuth"></div>
+      <a class="nav-cta" href="index.html">返回首页</a>
+    </div>
   </div>
 </nav>
 
@@ -168,5 +172,6 @@
   }, { threshold: 0.12 });
   document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 </script>
+<script src="js/auth.js"></script>
 </body>
 </html>
